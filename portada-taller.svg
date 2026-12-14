@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Taller de mecanizado con torno y fresadora CNC</title>
+  <desc id="descripcion">Ilustración de un taller industrial moderno con un torno CNC, una fresadora CNC, herramientas y virutas metálicas.</desc>
+  <defs>
+    <linearGradient id="pared" x2="0" y2="1">
+      <stop stop-color="#334155"/>
+      <stop offset="1" stop-color="#172033"/>
+    </linearGradient>
+    <linearGradient id="acero" x2="0" y2="1">
+      <stop stop-color="#e2e8f0"/>
+      <stop offset=".48" stop-color="#94a3b8"/>
+      <stop offset="1" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="cristal" x2="0" y2="1">
+      <stop stop-color="#0c2537"/>
+      <stop offset="1" stop-color="#164e63"/>
+    </linearGradient>
+    <pattern id="rejilla" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0v48" fill="none" stroke="#64748b" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="580" fill="url(#pared)"/>
+  <rect width="960" height="370" fill="url(#rejilla)"/>
+  <path d="M0 370h960v210H0z" fill="#263449"/>
+  <path d="M0 370h960" stroke="#f59e0b" stroke-width="8"/>
+  <path d="M0 414h960v166H0z" fill="#1e293b"/>
+  <path d="M0 414h960" stroke="#475569" stroke-width="3"/>
+
+  <!-- Ventanas altas y luces del taller -->
+  <path d="M52 72h176v108H52zM732 72h176v108H732z" fill="#0f172a" stroke="#64748b" stroke-width="7"/>
+  <path d="M62 82h156v88H62zM742 82h156v88H742z" fill="url(#cristal)"/>
+  <path d="M140 82v88m-78-44h156M820 82v88m-78-44h156" stroke="#94a3b8" stroke-opacity=".55" stroke-width="4"/>
+  <path d="M300 54h160l26 14H274zm250 0h160l26 14H524z" fill="#f8fafc" opacity=".92"/>
+  <path d="M326 68h108m168 0h108" stroke="#fef3c7" stroke-width="6" opacity=".8"/>
+  <path d="M382 68v24m196-24v24" stroke="#94a3b8" stroke-width="4"/>
+
+  <!-- Torno CNC -->
+  <g>
+    <path d="M70 282h374v151H70z" rx="8" fill="#cbd5e1"/>
+    <path d="M70 282h374v19H70z" fill="#94a3b8"/>
+    <rect x="91" y="306" width="234" height="91" rx="5" fill="#334155"/>
+    <rect x="101" y="316" width="214" height="71" rx="3" fill="url(#cristal)" stroke="#0f172a" stroke-width="5"/>
+    <path d="M118 354h180" stroke="#bae6fd" stroke-opacity=".6" stroke-width="2"/>
+    <circle cx="158" cy="351" r="22" fill="#94a3b8" stroke="#e2e8f0" stroke-width="5"/>
+    <circle cx="158" cy="351" r="8" fill="#334155"/>
+    <path d="M180 351h82" stroke="#f8fafc" stroke-width="9"/>
+    <path d="M206 339l16 12-16 12" fill="none" stroke="#f59e0b" stroke-width="5"/>
+    <rect x="340" y="307" width="82" height="88" rx="5" fill="#475569"/>
+    <rect x="349" y="316" width="64" height="39" rx="3" fill="#0f172a"/>
+    <rect x="355" y="322" width="52" height="27" fill="#7dd3fc"/>
+    <path d="M351 370h14m9 0h14m9 0h14" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+    <path d="M100 405h320v24H100z" fill="#64748b"/>
+    <path d="M85 433h345v22H85z" fill="#475569"/>
+    <path d="M103 455v21m294-21v21" stroke="#94a3b8" stroke-width="12"/>
+    <rect x="82" y="474" width="340" height="18" rx="3" fill="#334155"/>
+    <circle cx="383" cy="326" r="5" fill="#22c55e"/>
+    <circle cx="383" cy="342" r="5" fill="#f59e0b"/>
+    <text x="88" y="272" fill="#f8fafc" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">TORNO CNC</text>
+  </g>
+
+  <!-- Fresadora CNC -->
+  <g>
+    <path d="M514 235h365v198H514z" fill="#cbd5e1"/>
+    <path d="M514 235h365v20H514z" fill="#94a3b8"/>
+    <rect x="536" y="260" width="229" height="132" rx="5" fill="#334155"/>
+    <rect x="548" y="271" width="205" height="109" rx="3" fill="url(#cristal)" stroke="#0f172a" stroke-width="5"/>
+    <path d="M565 345h173m-86-62v75" stroke="#bae6fd" stroke-opacity=".55" stroke-width="2"/>
+    <path d="M615 285h105v11H615z" fill="#94a3b8"/>
+    <path d="M662 296h16v47h-16z" fill="#e2e8f0"/>
+    <path d="M654 343h32l-7 17h-18z" fill="#f59e0b"/>
+    <path d="M620 365h103" stroke="#94a3b8" stroke-width="9"/>
+    <path d="M638 358l-10 7 10 7m68-14 10 7-10 7" fill="none" stroke="#f8fafc" stroke-width="3"/>
+    <rect x="779" y="260" width="79" height="132" rx="5" fill="#475569"/>
+    <rect x="788" y="271" width="61" height="44" rx="3" fill="#0f172a"/>
+    <rect x="793" y="276" width="51" height="33" fill="#7dd3fc"/>
+    <path d="M791 330h12m8 0h12m8 0h12m-52 20h12m8 0h12m8 0h12" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+    <path d="M540 405h313v24H540z" fill="#64748b"/>
+    <path d="M526 433h340v22H526z" fill="#475569"/>
+    <path d="M550 455v21m292-21v21" stroke="#94a3b8" stroke-width="12"/>
+    <rect x="526" y="474" width="340" height="18" rx="3" fill="#334155"/>
+    <circle cx="824" cy="327" r="5" fill="#22c55e"/>
+    <circle cx="824" cy="343" r="5" fill="#f59e0b"/>
+    <text x="530" y="224" fill="#f8fafc" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">FRESADORA CNC</text>
+  </g>
+
+  <!-- Banco, herramientas y virutas -->
+  <path d="M120 510h715" stroke="#94a3b8" stroke-width="5"/>
+  <path d="M138 512v35m690-35v35" stroke="#64748b" stroke-width="9"/>
+  <path d="M167 509l12-15 12 15m30 0 12-15 12 15m478 0 12-15 12 15m30 0 12-15 12 15" fill="none" stroke="#f59e0b" stroke-width="4"/>
+  <path d="M460 473c13-20 21-4 9 5-11 8 6 16 15 1m-13-7c18-12 25 4 9 9" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+  <path d="M485 492c9-13 18-3 9 4m15-9c12-12 19-1 8 5" fill="none" stroke="#94a3b8" stroke-width="3"/>
+  <path d="M32 538h896" stroke="#f59e0b" stroke-width="3" stroke-dasharray="18 13" opacity=".8"/>
+  <path d="M40 551h880" stroke="#475569" stroke-width="2"/>
+</svg>

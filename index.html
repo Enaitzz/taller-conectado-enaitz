@@ -9,11 +9,33 @@
 </head>
 <body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
 
-  <!-- CABECERA Y MENÚ (Sprint 1: añadid aquí los enlaces a vuestras páginas) -->
+  <!-- CABECERA Y MENÚ -->
   <header class="bg-slate-900 text-white">
-    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between gap-4">
       <a href="index.html" class="font-bold text-lg">TXIRBIL <span class="text-amber-400">Taller Conectado</span></a>
-      <nav class="text-sm text-slate-300">Menú en construcción</nav>
+
+      <!-- Menú para ordenador -->
+      <nav class="hidden md:flex items-center gap-5 text-sm" aria-label="Menú principal">
+        <a href="index.html" class="text-amber-400 font-semibold">Inicio</a>
+        <a href="nube.html" class="hover:text-amber-400">La nube</a>
+        <a href="partes.html" class="hover:text-amber-400">Partes</a>
+        <a href="maquina-conectada.html" class="hover:text-amber-400">Máquina conectada</a>
+        <a href="tecnologias.html" class="hover:text-amber-400">Tecnologías</a>
+        <a href="propuesta.html" class="hover:text-amber-400">Propuesta</a>
+      </nav>
+
+      <!-- Menú para móvil -->
+      <details class="md:hidden relative">
+        <summary class="cursor-pointer list-none border border-slate-600 rounded px-3 py-2 text-lg" aria-label="Abrir menú">☰</summary>
+        <nav class="absolute right-0 mt-2 w-48 rounded bg-slate-800 border border-slate-700 p-2 shadow-lg flex flex-col gap-1 text-sm" aria-label="Menú principal móvil">
+          <a href="index.html" class="rounded px-3 py-2 text-amber-400 font-semibold">Inicio</a>
+          <a href="nube.html" class="rounded px-3 py-2 hover:bg-slate-700">La nube</a>
+          <a href="partes.html" class="rounded px-3 py-2 hover:bg-slate-700">Partes</a>
+          <a href="maquina-conectada.html" class="rounded px-3 py-2 hover:bg-slate-700">Máquina conectada</a>
+          <a href="tecnologias.html" class="rounded px-3 py-2 hover:bg-slate-700">Tecnologías</a>
+          <a href="propuesta.html" class="rounded px-3 py-2 hover:bg-slate-700">Propuesta</a>
+        </nav>
+      </details>
     </div>
   </header>
 
